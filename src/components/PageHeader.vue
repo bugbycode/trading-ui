@@ -286,12 +286,12 @@
                     <el-radio-button label="关闭" :value="0"/>
                 </el-radio-group>
             </el-form-item>
-            <el-form-item label="双向持仓" :label-width="hmacFormLabelWidth" >
+            <!--<el-form-item label="双向持仓" :label-width="hmacFormLabelWidth" >
                 <el-radio-group v-model="hmacForm.dualSidePosition" size="small">
                     <el-radio-button label="开启" :value="1" />
                     <el-radio-button label="关闭" :value="0"/>
                 </el-radio-group>
-            </el-form-item>
+            </el-form-item>-->
             <el-form-item label="跟踪委托" :label-width="hmacFormLabelWidth">
                 <el-radio-group v-model="hmacForm.callbackRateEnabled" size="small">
                     <el-radio-button label="开启" :value="1" />
@@ -327,7 +327,7 @@
                     <el-radio-button label="开启" :value="1" />
                     <el-radio-button label="关闭" :value="0"/>
                 </el-radio-group>
-            </el-form-item>-->
+            </el-form-item>
             <el-form-item label="交易风格" :label-width="hmacFormLabelWidth" >
                 <el-radio-group v-model="hmacForm.tradeStyle" size="small">
                     <el-radio-button label="激进" :value="1" />
@@ -336,7 +336,7 @@
             </el-form-item>
             <el-form-item v-if="hmacForm.tradeStyle == 0" label="止盈限制" :label-width="hmacFormLabelWidth" >
                 <el-slider v-model="hmacForm.profitLimit" :step="0.1" :min="0.1" :max="100.0" show-input />
-            </el-form-item>
+            </el-form-item>-->
             <el-form-item label="下单通知" :label-width="hmacFormLabelWidth" >
                 <el-radio-group v-model="hmacForm.recvTrade" size="small">
                     <el-radio-button label="开启" :value="1" />
